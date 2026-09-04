@@ -17,7 +17,7 @@
             <meta name="viewport" content="width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
             <style>
-                #map_37e23869aec71bb3558106032a63ddd6 {
+                #map_d4bbaa1c66fc1056d0da67ce2270df0e {
                     position: relative;
                     width: 100.0%;
                     height: 100.0%;
@@ -82,22 +82,30 @@
     font-size: 14px;
     box-shadow: 2px 2px 6px rgba(0,0,0,0.3);
 ">
+
     <b>Legenda clienti</b><br>
+
     <span style="color:lightblue;">●</span> 1 - 19<br>
     <span style="color:green;">●</span> 20 - 49<br>
     <span style="color:orange;">●</span> 50 - 99<br>
     <span style="color:red;">●</span> 100 - 199<br>
     <span style="color:darkred;">●</span> 200+<br>
+
+    <hr style="margin:8px 0;">
+
+    <b>Copertura CAP:</b> 62.5%<br>
+    <b>Vendite con CAP:</b> 4145 su 6637
+
 </div>
     
-            <div class="folium-map" id="map_37e23869aec71bb3558106032a63ddd6" ></div>
+            <div class="folium-map" id="map_d4bbaa1c66fc1056d0da67ce2270df0e" ></div>
         
 </body>
 <script>
     
     
-            var map_37e23869aec71bb3558106032a63ddd6 = L.map(
-                "map_37e23869aec71bb3558106032a63ddd6",
+            var map_d4bbaa1c66fc1056d0da67ce2270df0e = L.map(
+                "map_d4bbaa1c66fc1056d0da67ce2270df0e",
                 {
                     center: [42.5, 13.0],
                     crs: L.CRS.EPSG3857,
@@ -114,7 +122,7 @@
 
         
     
-            var tile_layer_d9e18578ac46f0be5d875686c965c290 = L.tileLayer(
+            var tile_layer_3613147de946867512f2b4681a35989e = L.tileLayer(
                 "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
                 {
   "minZoom": 0,
@@ -131,17 +139,17 @@
             );
         
     
-            tile_layer_d9e18578ac46f0be5d875686c965c290.addTo(map_37e23869aec71bb3558106032a63ddd6);
+            tile_layer_3613147de946867512f2b4681a35989e.addTo(map_d4bbaa1c66fc1056d0da67ce2270df0e);
         
     
-            var marker_2da16bc79260221ef8c92c9b94de3bab = L.marker(
+            var marker_ced5bc87937586258c7092ee315c30ce = L.marker(
                 [43.3383316, 12.5788876],
                 {
 }
-            ).addTo(map_37e23869aec71bb3558106032a63ddd6);
+            ).addTo(map_d4bbaa1c66fc1056d0da67ce2270df0e);
         
     
-            var icon_3a67004daa5ff4b90f8dc0d0d20ff564 = L.AwesomeMarkers.icon(
+            var icon_77e386d2dd0e665edab85a9676678f2c = L.AwesomeMarkers.icon(
                 {
   "markerColor": "darkred",
   "iconColor": "white",
@@ -152,34 +160,34 @@
             );
         
     
-        var popup_3b62195a06c24862652d25ae642b54fd = L.popup({
+        var popup_2ad667a8ad73a29002709080ded00ffa = L.popup({
   "maxWidth": 300,
 });
 
         
             
-                var html_016ff6a6cb6d38bd7e603c322894ba4d = $(`<div id="html_016ff6a6cb6d38bd7e603c322894ba4d" style="width: 100.0%; height: 100.0%;">     <div style="font-size:14px; line-height:1.5;">         <b>📍 Gubbio, Perugia, Umbria, Italia</b><br>         CAP: 06024<br>         Clienti: <b>4084</b>     </div>     </div>`)[0];
-                popup_3b62195a06c24862652d25ae642b54fd.setContent(html_016ff6a6cb6d38bd7e603c322894ba4d);
+                var html_ab026bed9a32556cdf17e22cc703c392 = $(`<div id="html_ab026bed9a32556cdf17e22cc703c392" style="width: 100.0%; height: 100.0%;">     <div style="font-size:14px; line-height:1.5;">          <b>📍 Gubbio, Perugia, Umbria, Italia</b><br>          <b>CAP:</b> 06024<br>          <b>Clienti:</b> 4084<br>          <b>Percentuale:</b> 98.53%      </div>     </div>`)[0];
+                popup_2ad667a8ad73a29002709080ded00ffa.setContent(html_ab026bed9a32556cdf17e22cc703c392);
             
         
 
-        marker_2da16bc79260221ef8c92c9b94de3bab.bindPopup(popup_3b62195a06c24862652d25ae642b54fd)
+        marker_ced5bc87937586258c7092ee315c30ce.bindPopup(popup_2ad667a8ad73a29002709080ded00ffa)
         ;
 
         
     
     
-                marker_2da16bc79260221ef8c92c9b94de3bab.setIcon(icon_3a67004daa5ff4b90f8dc0d0d20ff564);
+                marker_ced5bc87937586258c7092ee315c30ce.setIcon(icon_77e386d2dd0e665edab85a9676678f2c);
             
     
-            var marker_06c634e4071d73efca93fc469704b9dd = L.marker(
+            var marker_8022f7a50604a0f87704635d187439ce = L.marker(
                 [43.2320805, 12.7357015],
                 {
 }
-            ).addTo(map_37e23869aec71bb3558106032a63ddd6);
+            ).addTo(map_d4bbaa1c66fc1056d0da67ce2270df0e);
         
     
-            var icon_228af224edba178d447adbf0b150f483 = L.AwesomeMarkers.icon(
+            var icon_7fad181e3b72be5581e402cde6ebf3ea = L.AwesomeMarkers.icon(
                 {
   "markerColor": "green",
   "iconColor": "white",
@@ -190,34 +198,34 @@
             );
         
     
-        var popup_3f043aa1580c913f60e8412ab55496c0 = L.popup({
+        var popup_79b642e4f555cf9a68b0a9472c5b1d85 = L.popup({
   "maxWidth": 300,
 });
 
         
             
-                var html_c7e66ea56e14eddaf0e3cfbd4a8410a8 = $(`<div id="html_c7e66ea56e14eddaf0e3cfbd4a8410a8" style="width: 100.0%; height: 100.0%;">     <div style="font-size:14px; line-height:1.5;">         <b>📍 Gualdo Tadino, Perugia, Umbria, Italia</b><br>         CAP: 06023<br>         Clienti: <b>26</b>     </div>     </div>`)[0];
-                popup_3f043aa1580c913f60e8412ab55496c0.setContent(html_c7e66ea56e14eddaf0e3cfbd4a8410a8);
+                var html_2124715e4a9355bd868eaa230ab25b91 = $(`<div id="html_2124715e4a9355bd868eaa230ab25b91" style="width: 100.0%; height: 100.0%;">     <div style="font-size:14px; line-height:1.5;">          <b>📍 Gualdo Tadino, Perugia, Umbria, Italia</b><br>          <b>CAP:</b> 06023<br>          <b>Clienti:</b> 26<br>          <b>Percentuale:</b> 0.63%      </div>     </div>`)[0];
+                popup_79b642e4f555cf9a68b0a9472c5b1d85.setContent(html_2124715e4a9355bd868eaa230ab25b91);
             
         
 
-        marker_06c634e4071d73efca93fc469704b9dd.bindPopup(popup_3f043aa1580c913f60e8412ab55496c0)
+        marker_8022f7a50604a0f87704635d187439ce.bindPopup(popup_79b642e4f555cf9a68b0a9472c5b1d85)
         ;
 
         
     
     
-                marker_06c634e4071d73efca93fc469704b9dd.setIcon(icon_228af224edba178d447adbf0b150f483);
+                marker_8022f7a50604a0f87704635d187439ce.setIcon(icon_7fad181e3b72be5581e402cde6ebf3ea);
             
     
-            var marker_10d788c6dafec7227c3e1c15fccc5e6f = L.marker(
+            var marker_7c7e389fe78f08341cf25a7291b27651 = L.marker(
                 [43.5544712, 12.6530166],
                 {
 }
-            ).addTo(map_37e23869aec71bb3558106032a63ddd6);
+            ).addTo(map_d4bbaa1c66fc1056d0da67ce2270df0e);
         
     
-            var icon_0b9befb96b4eccfe29206c73d1b18a76 = L.AwesomeMarkers.icon(
+            var icon_0f65b95af704262415dbd6047581458a = L.AwesomeMarkers.icon(
                 {
   "markerColor": "lightblue",
   "iconColor": "white",
@@ -228,34 +236,34 @@
             );
         
     
-        var popup_03dafe6c760752fd2d784f2192cd51b9 = L.popup({
+        var popup_5a8ae59e61afa6a31ab727753feaef5d = L.popup({
   "maxWidth": 300,
 });
 
         
             
-                var html_e28f212726a2ffeb6cc7e1a85e62bba0 = $(`<div id="html_e28f212726a2ffeb6cc7e1a85e62bba0" style="width: 100.0%; height: 100.0%;">     <div style="font-size:14px; line-height:1.5;">         <b>📍 Cagli, Pesaro e Urbino, Marche, Italia</b><br>         CAP: 61043<br>         Clienti: <b>6</b>     </div>     </div>`)[0];
-                popup_03dafe6c760752fd2d784f2192cd51b9.setContent(html_e28f212726a2ffeb6cc7e1a85e62bba0);
+                var html_394766eae8a111d0dd0bf86197b85c1e = $(`<div id="html_394766eae8a111d0dd0bf86197b85c1e" style="width: 100.0%; height: 100.0%;">     <div style="font-size:14px; line-height:1.5;">          <b>📍 Cagli, Pesaro e Urbino, Marche, Italia</b><br>          <b>CAP:</b> 61043<br>          <b>Clienti:</b> 6<br>          <b>Percentuale:</b> 0.14%      </div>     </div>`)[0];
+                popup_5a8ae59e61afa6a31ab727753feaef5d.setContent(html_394766eae8a111d0dd0bf86197b85c1e);
             
         
 
-        marker_10d788c6dafec7227c3e1c15fccc5e6f.bindPopup(popup_03dafe6c760752fd2d784f2192cd51b9)
+        marker_7c7e389fe78f08341cf25a7291b27651.bindPopup(popup_5a8ae59e61afa6a31ab727753feaef5d)
         ;
 
         
     
     
-                marker_10d788c6dafec7227c3e1c15fccc5e6f.setIcon(icon_0b9befb96b4eccfe29206c73d1b18a76);
+                marker_7c7e389fe78f08341cf25a7291b27651.setIcon(icon_0f65b95af704262415dbd6047581458a);
             
     
-            var marker_08dded6203c26dd9cf1de0b2f682ad8a = L.marker(
+            var marker_ecc6a549026f6a7d37f103b4eded8db9 = L.marker(
                 [43.3317283, 12.9066069],
                 {
 }
-            ).addTo(map_37e23869aec71bb3558106032a63ddd6);
+            ).addTo(map_d4bbaa1c66fc1056d0da67ce2270df0e);
         
     
-            var icon_0841853be5e0713493909fb6a67f8b5d = L.AwesomeMarkers.icon(
+            var icon_f22dbb29a281bcf8695ff789fb2480b9 = L.AwesomeMarkers.icon(
                 {
   "markerColor": "lightblue",
   "iconColor": "white",
@@ -266,34 +274,34 @@
             );
         
     
-        var popup_344b157a7401a1b4951d5eb2b10dadde = L.popup({
+        var popup_54994a0d331a04934b54c58f40e6d92d = L.popup({
   "maxWidth": 300,
 });
 
         
             
-                var html_f5fca3a3478fbd9b6868a5a52c652ee6 = $(`<div id="html_f5fca3a3478fbd9b6868a5a52c652ee6" style="width: 100.0%; height: 100.0%;">     <div style="font-size:14px; line-height:1.5;">         <b>📍 Fabriano, Ancona, Marche, Italia</b><br>         CAP: 60044<br>         Clienti: <b>6</b>     </div>     </div>`)[0];
-                popup_344b157a7401a1b4951d5eb2b10dadde.setContent(html_f5fca3a3478fbd9b6868a5a52c652ee6);
+                var html_2e90f7116486ccc6759cc5a93915797c = $(`<div id="html_2e90f7116486ccc6759cc5a93915797c" style="width: 100.0%; height: 100.0%;">     <div style="font-size:14px; line-height:1.5;">          <b>📍 Fabriano, Ancona, Marche, Italia</b><br>          <b>CAP:</b> 60044<br>          <b>Clienti:</b> 6<br>          <b>Percentuale:</b> 0.14%      </div>     </div>`)[0];
+                popup_54994a0d331a04934b54c58f40e6d92d.setContent(html_2e90f7116486ccc6759cc5a93915797c);
             
         
 
-        marker_08dded6203c26dd9cf1de0b2f682ad8a.bindPopup(popup_344b157a7401a1b4951d5eb2b10dadde)
+        marker_ecc6a549026f6a7d37f103b4eded8db9.bindPopup(popup_54994a0d331a04934b54c58f40e6d92d)
         ;
 
         
     
     
-                marker_08dded6203c26dd9cf1de0b2f682ad8a.setIcon(icon_0841853be5e0713493909fb6a67f8b5d);
+                marker_ecc6a549026f6a7d37f103b4eded8db9.setIcon(icon_f22dbb29a281bcf8695ff789fb2480b9);
             
     
-            var marker_935103a7842abc7c82ec227af5d13ecf = L.marker(
+            var marker_07af8a2fa2e65aa23f155b2d7e002d12 = L.marker(
                 [43.3034648, 12.7545871],
                 {
 }
-            ).addTo(map_37e23869aec71bb3558106032a63ddd6);
+            ).addTo(map_d4bbaa1c66fc1056d0da67ce2270df0e);
         
     
-            var icon_d4b1e87bccc4b0cb7aea8fbb13cc8c94 = L.AwesomeMarkers.icon(
+            var icon_4b17ab3c7a233257f9ba79d35a79203e = L.AwesomeMarkers.icon(
                 {
   "markerColor": "lightblue",
   "iconColor": "white",
@@ -304,34 +312,34 @@
             );
         
     
-        var popup_5c2cc1a2b3e3c3f628e50f5f7a66935c = L.popup({
+        var popup_549ec735fe6735795cf3768b06182c0b = L.popup({
   "maxWidth": 300,
 });
 
         
             
-                var html_5d3135cd7927e47e7d71142195d05975 = $(`<div id="html_5d3135cd7927e47e7d71142195d05975" style="width: 100.0%; height: 100.0%;">     <div style="font-size:14px; line-height:1.5;">         <b>📍 Fossato di Vico, Perugia, Umbria, Italia</b><br>         CAP: 06022<br>         Clienti: <b>5</b>     </div>     </div>`)[0];
-                popup_5c2cc1a2b3e3c3f628e50f5f7a66935c.setContent(html_5d3135cd7927e47e7d71142195d05975);
+                var html_e5ece9b665ba518dad2475d67ac939fc = $(`<div id="html_e5ece9b665ba518dad2475d67ac939fc" style="width: 100.0%; height: 100.0%;">     <div style="font-size:14px; line-height:1.5;">          <b>📍 Fossato di Vico, Perugia, Umbria, Italia</b><br>          <b>CAP:</b> 06022<br>          <b>Clienti:</b> 5<br>          <b>Percentuale:</b> 0.12%      </div>     </div>`)[0];
+                popup_549ec735fe6735795cf3768b06182c0b.setContent(html_e5ece9b665ba518dad2475d67ac939fc);
             
         
 
-        marker_935103a7842abc7c82ec227af5d13ecf.bindPopup(popup_5c2cc1a2b3e3c3f628e50f5f7a66935c)
+        marker_07af8a2fa2e65aa23f155b2d7e002d12.bindPopup(popup_549ec735fe6735795cf3768b06182c0b)
         ;
 
         
     
     
-                marker_935103a7842abc7c82ec227af5d13ecf.setIcon(icon_d4b1e87bccc4b0cb7aea8fbb13cc8c94);
+                marker_07af8a2fa2e65aa23f155b2d7e002d12.setIcon(icon_4b17ab3c7a233257f9ba79d35a79203e);
             
     
-            var marker_82f7e25d2d431ffad4d218291cd20938 = L.marker(
+            var marker_042720a7adcefb6951bca4db0fcc61f3 = L.marker(
                 [43.3332696, 12.7424958],
                 {
 }
-            ).addTo(map_37e23869aec71bb3558106032a63ddd6);
+            ).addTo(map_d4bbaa1c66fc1056d0da67ce2270df0e);
         
     
-            var icon_10197e5bf47dc692f3ac4fa4107f1f28 = L.AwesomeMarkers.icon(
+            var icon_6f65eef9fc2718a9098bb2710b4ed193 = L.AwesomeMarkers.icon(
                 {
   "markerColor": "lightblue",
   "iconColor": "white",
@@ -342,34 +350,34 @@
             );
         
     
-        var popup_b27c03b1cce3b2808b2a9f723f7818d4 = L.popup({
+        var popup_d844e72b0c897c63aeb5cff4e0ef18e0 = L.popup({
   "maxWidth": 300,
 });
 
         
             
-                var html_b2c2469a622d31d55ee682dfffacc599 = $(`<div id="html_b2c2469a622d31d55ee682dfffacc599" style="width: 100.0%; height: 100.0%;">     <div style="font-size:14px; line-height:1.5;">         <b>📍 Sigillo, Perugia, Umbria, Italia</b><br>         CAP: 06028<br>         Clienti: <b>4</b>     </div>     </div>`)[0];
-                popup_b27c03b1cce3b2808b2a9f723f7818d4.setContent(html_b2c2469a622d31d55ee682dfffacc599);
+                var html_f272131b15772010427fbd105211ef6e = $(`<div id="html_f272131b15772010427fbd105211ef6e" style="width: 100.0%; height: 100.0%;">     <div style="font-size:14px; line-height:1.5;">          <b>📍 Sigillo, Perugia, Umbria, Italia</b><br>          <b>CAP:</b> 06028<br>          <b>Clienti:</b> 4<br>          <b>Percentuale:</b> 0.10%      </div>     </div>`)[0];
+                popup_d844e72b0c897c63aeb5cff4e0ef18e0.setContent(html_f272131b15772010427fbd105211ef6e);
             
         
 
-        marker_82f7e25d2d431ffad4d218291cd20938.bindPopup(popup_b27c03b1cce3b2808b2a9f723f7818d4)
+        marker_042720a7adcefb6951bca4db0fcc61f3.bindPopup(popup_d844e72b0c897c63aeb5cff4e0ef18e0)
         ;
 
         
     
     
-                marker_82f7e25d2d431ffad4d218291cd20938.setIcon(icon_10197e5bf47dc692f3ac4fa4107f1f28);
+                marker_042720a7adcefb6951bca4db0fcc61f3.setIcon(icon_6f65eef9fc2718a9098bb2710b4ed193);
             
     
-            var marker_fee9510b7730a56cb44fe6e2c287beef = L.marker(
+            var marker_b4e2b09956168d2c4d68cdf22af7555e = L.marker(
                 [43.4037748, 12.6696447],
                 {
 }
-            ).addTo(map_37e23869aec71bb3558106032a63ddd6);
+            ).addTo(map_d4bbaa1c66fc1056d0da67ce2270df0e);
         
     
-            var icon_d2ab01fa702818836647dbfb022e5f35 = L.AwesomeMarkers.icon(
+            var icon_1dc41aa8721ff8ce0ba91177fc980e0c = L.AwesomeMarkers.icon(
                 {
   "markerColor": "lightblue",
   "iconColor": "white",
@@ -380,34 +388,34 @@
             );
         
     
-        var popup_4d735665d8a1de78c58ae332af127288 = L.popup({
+        var popup_e0642261cb6c74fef05e5f3d64d2ec65 = L.popup({
   "maxWidth": 300,
 });
 
         
             
-                var html_a5748028c1385851f4220ee593e8458e = $(`<div id="html_a5748028c1385851f4220ee593e8458e" style="width: 100.0%; height: 100.0%;">     <div style="font-size:14px; line-height:1.5;">         <b>📍 Scheggia e Pascelupo, Perugia, Umbria, Italia</b><br>         CAP: 06027<br>         Clienti: <b>3</b>     </div>     </div>`)[0];
-                popup_4d735665d8a1de78c58ae332af127288.setContent(html_a5748028c1385851f4220ee593e8458e);
+                var html_63fdb9087fe32965dfbe08e900853597 = $(`<div id="html_63fdb9087fe32965dfbe08e900853597" style="width: 100.0%; height: 100.0%;">     <div style="font-size:14px; line-height:1.5;">          <b>📍 Scheggia e Pascelupo, Perugia, Umbria, Italia</b><br>          <b>CAP:</b> 06027<br>          <b>Clienti:</b> 3<br>          <b>Percentuale:</b> 0.07%      </div>     </div>`)[0];
+                popup_e0642261cb6c74fef05e5f3d64d2ec65.setContent(html_63fdb9087fe32965dfbe08e900853597);
             
         
 
-        marker_fee9510b7730a56cb44fe6e2c287beef.bindPopup(popup_4d735665d8a1de78c58ae332af127288)
+        marker_b4e2b09956168d2c4d68cdf22af7555e.bindPopup(popup_e0642261cb6c74fef05e5f3d64d2ec65)
         ;
 
         
     
     
-                marker_fee9510b7730a56cb44fe6e2c287beef.setIcon(icon_d2ab01fa702818836647dbfb022e5f35);
+                marker_b4e2b09956168d2c4d68cdf22af7555e.setIcon(icon_1dc41aa8721ff8ce0ba91177fc980e0c);
             
     
-            var marker_168e5d549d8755390b7fbb5eb5a09af0 = L.marker(
+            var marker_206e328f749e8d679cef904d7451d045 = L.marker(
                 [43.2987632, 13.4506951],
                 {
 }
-            ).addTo(map_37e23869aec71bb3558106032a63ddd6);
+            ).addTo(map_d4bbaa1c66fc1056d0da67ce2270df0e);
         
     
-            var icon_957313f6242b974b214ba1ac131c7d98 = L.AwesomeMarkers.icon(
+            var icon_459579c72fee9c8d6501e0ee9ec2a429 = L.AwesomeMarkers.icon(
                 {
   "markerColor": "lightblue",
   "iconColor": "white",
@@ -418,34 +426,34 @@
             );
         
     
-        var popup_1aa61993ecbfca367a22dfd47c51c7d1 = L.popup({
+        var popup_a20faee19a733ff610085356faef5ff8 = L.popup({
   "maxWidth": 300,
 });
 
         
             
-                var html_e78137c3881dc6327ba99ab39d16d766 = $(`<div id="html_e78137c3881dc6327ba99ab39d16d766" style="width: 100.0%; height: 100.0%;">     <div style="font-size:14px; line-height:1.5;">         <b>📍 Macerata, Marche, Italia</b><br>         CAP: 62100<br>         Clienti: <b>3</b>     </div>     </div>`)[0];
-                popup_1aa61993ecbfca367a22dfd47c51c7d1.setContent(html_e78137c3881dc6327ba99ab39d16d766);
+                var html_0b95bca28baa6e134e4464fcf9e29c72 = $(`<div id="html_0b95bca28baa6e134e4464fcf9e29c72" style="width: 100.0%; height: 100.0%;">     <div style="font-size:14px; line-height:1.5;">          <b>📍 Macerata, Marche, Italia</b><br>          <b>CAP:</b> 62100<br>          <b>Clienti:</b> 3<br>          <b>Percentuale:</b> 0.07%      </div>     </div>`)[0];
+                popup_a20faee19a733ff610085356faef5ff8.setContent(html_0b95bca28baa6e134e4464fcf9e29c72);
             
         
 
-        marker_168e5d549d8755390b7fbb5eb5a09af0.bindPopup(popup_1aa61993ecbfca367a22dfd47c51c7d1)
+        marker_206e328f749e8d679cef904d7451d045.bindPopup(popup_a20faee19a733ff610085356faef5ff8)
         ;
 
         
     
     
-                marker_168e5d549d8755390b7fbb5eb5a09af0.setIcon(icon_957313f6242b974b214ba1ac131c7d98);
+                marker_206e328f749e8d679cef904d7451d045.setIcon(icon_459579c72fee9c8d6501e0ee9ec2a429);
             
     
-            var marker_ecec8550eec9c7e66d0cf321731d4088 = L.marker(
+            var marker_acd57006ac1dc18ef4e4620b2f4583ad = L.marker(
                 [43.0685262, 12.6058266],
                 {
 }
-            ).addTo(map_37e23869aec71bb3558106032a63ddd6);
+            ).addTo(map_d4bbaa1c66fc1056d0da67ce2270df0e);
         
     
-            var icon_9c3e196d5d03bb8cf75c872eede4673e = L.AwesomeMarkers.icon(
+            var icon_b48db0fe04ffb910575b8134e1ee5264 = L.AwesomeMarkers.icon(
                 {
   "markerColor": "lightblue",
   "iconColor": "white",
@@ -456,34 +464,34 @@
             );
         
     
-        var popup_03dc8b32ea63d411986af03f1bbd17ed = L.popup({
+        var popup_7a58d6fc66481629b537cb35a4a697e7 = L.popup({
   "maxWidth": 300,
 });
 
         
             
-                var html_e6b67330c375a3b4dbe913e5bf1c5aaa = $(`<div id="html_e6b67330c375a3b4dbe913e5bf1c5aaa" style="width: 100.0%; height: 100.0%;">     <div style="font-size:14px; line-height:1.5;">         <b>📍 Assisi, Perugia, Umbria, Italia</b><br>         CAP: 06081<br>         Clienti: <b>2</b>     </div>     </div>`)[0];
-                popup_03dc8b32ea63d411986af03f1bbd17ed.setContent(html_e6b67330c375a3b4dbe913e5bf1c5aaa);
+                var html_e197a43d1d9df4b08dc35a5f292ec578 = $(`<div id="html_e197a43d1d9df4b08dc35a5f292ec578" style="width: 100.0%; height: 100.0%;">     <div style="font-size:14px; line-height:1.5;">          <b>📍 Assisi, Perugia, Umbria, Italia</b><br>          <b>CAP:</b> 06081<br>          <b>Clienti:</b> 2<br>          <b>Percentuale:</b> 0.05%      </div>     </div>`)[0];
+                popup_7a58d6fc66481629b537cb35a4a697e7.setContent(html_e197a43d1d9df4b08dc35a5f292ec578);
             
         
 
-        marker_ecec8550eec9c7e66d0cf321731d4088.bindPopup(popup_03dc8b32ea63d411986af03f1bbd17ed)
+        marker_acd57006ac1dc18ef4e4620b2f4583ad.bindPopup(popup_7a58d6fc66481629b537cb35a4a697e7)
         ;
 
         
     
     
-                marker_ecec8550eec9c7e66d0cf321731d4088.setIcon(icon_9c3e196d5d03bb8cf75c872eede4673e);
+                marker_acd57006ac1dc18ef4e4620b2f4583ad.setIcon(icon_b48db0fe04ffb910575b8134e1ee5264);
             
     
-            var marker_19e8a34c162493d1b7b9fc8f145b8fb6 = L.marker(
+            var marker_aff7c1882b44edd016eff7431443e1fd = L.marker(
                 [42.9363451, 12.0142852],
                 {
 }
-            ).addTo(map_37e23869aec71bb3558106032a63ddd6);
+            ).addTo(map_d4bbaa1c66fc1056d0da67ce2270df0e);
         
     
-            var icon_b98828abd40c9a4ec17d3d5bce33aede = L.AwesomeMarkers.icon(
+            var icon_d0bc6b0245451b281bd4cc7eea7cc9ea = L.AwesomeMarkers.icon(
                 {
   "markerColor": "lightblue",
   "iconColor": "white",
@@ -494,34 +502,34 @@
             );
         
     
-        var popup_597a3c61285787585c9db77473255551 = L.popup({
+        var popup_1b8b7c79c895a7c0656f0866a09eb35c = L.popup({
   "maxWidth": 300,
 });
 
         
             
-                var html_ab6a4a6d59f64431309b1ed2d9f12372 = $(`<div id="html_ab6a4a6d59f64431309b1ed2d9f12372" style="width: 100.0%; height: 100.0%;">     <div style="font-size:14px; line-height:1.5;">         <b>📍 Città della Pieve, Perugia, Umbria, Italia</b><br>         CAP: 06026<br>         Clienti: <b>2</b>     </div>     </div>`)[0];
-                popup_597a3c61285787585c9db77473255551.setContent(html_ab6a4a6d59f64431309b1ed2d9f12372);
+                var html_653a9a43a3f395774200f1c09a0e1b08 = $(`<div id="html_653a9a43a3f395774200f1c09a0e1b08" style="width: 100.0%; height: 100.0%;">     <div style="font-size:14px; line-height:1.5;">          <b>📍 Città della Pieve, Perugia, Umbria, Italia</b><br>          <b>CAP:</b> 06026<br>          <b>Clienti:</b> 2<br>          <b>Percentuale:</b> 0.05%      </div>     </div>`)[0];
+                popup_1b8b7c79c895a7c0656f0866a09eb35c.setContent(html_653a9a43a3f395774200f1c09a0e1b08);
             
         
 
-        marker_19e8a34c162493d1b7b9fc8f145b8fb6.bindPopup(popup_597a3c61285787585c9db77473255551)
+        marker_aff7c1882b44edd016eff7431443e1fd.bindPopup(popup_1b8b7c79c895a7c0656f0866a09eb35c)
         ;
 
         
     
     
-                marker_19e8a34c162493d1b7b9fc8f145b8fb6.setIcon(icon_b98828abd40c9a4ec17d3d5bce33aede);
+                marker_aff7c1882b44edd016eff7431443e1fd.setIcon(icon_d0bc6b0245451b281bd4cc7eea7cc9ea);
             
     
-            var marker_fddb271b8c47524ce6539756a9f28e92 = L.marker(
+            var marker_ef57637fc659e30319ac6d41796fee22 = L.marker(
                 [43.07926, 12.3309925],
                 {
 }
-            ).addTo(map_37e23869aec71bb3558106032a63ddd6);
+            ).addTo(map_d4bbaa1c66fc1056d0da67ce2270df0e);
         
     
-            var icon_87817d5ea8b7e43f40de3ae116f560fd = L.AwesomeMarkers.icon(
+            var icon_a1794476ae0fd16383803f41a606bc01 = L.AwesomeMarkers.icon(
                 {
   "markerColor": "lightblue",
   "iconColor": "white",
@@ -532,34 +540,34 @@
             );
         
     
-        var popup_4d097fbb6f0bd9b9ea8b489b339a6357 = L.popup({
+        var popup_6dfde624201503aa37bdb8ad0bce16e5 = L.popup({
   "maxWidth": 300,
 });
 
         
             
-                var html_f600b64f06319031666d3a78a99b5666 = $(`<div id="html_f600b64f06319031666d3a78a99b5666" style="width: 100.0%; height: 100.0%;">     <div style="font-size:14px; line-height:1.5;">         <b>📍 Perugia, Umbria, Italia</b><br>         CAP: 06132<br>         Clienti: <b>1</b>     </div>     </div>`)[0];
-                popup_4d097fbb6f0bd9b9ea8b489b339a6357.setContent(html_f600b64f06319031666d3a78a99b5666);
+                var html_9f265cfe97f44ea61de46d433d591bf0 = $(`<div id="html_9f265cfe97f44ea61de46d433d591bf0" style="width: 100.0%; height: 100.0%;">     <div style="font-size:14px; line-height:1.5;">          <b>📍 Perugia, Umbria, Italia</b><br>          <b>CAP:</b> 06132<br>          <b>Clienti:</b> 1<br>          <b>Percentuale:</b> 0.02%      </div>     </div>`)[0];
+                popup_6dfde624201503aa37bdb8ad0bce16e5.setContent(html_9f265cfe97f44ea61de46d433d591bf0);
             
         
 
-        marker_fddb271b8c47524ce6539756a9f28e92.bindPopup(popup_4d097fbb6f0bd9b9ea8b489b339a6357)
+        marker_ef57637fc659e30319ac6d41796fee22.bindPopup(popup_6dfde624201503aa37bdb8ad0bce16e5)
         ;
 
         
     
     
-                marker_fddb271b8c47524ce6539756a9f28e92.setIcon(icon_87817d5ea8b7e43f40de3ae116f560fd);
+                marker_ef57637fc659e30319ac6d41796fee22.setIcon(icon_a1794476ae0fd16383803f41a606bc01);
             
     
-            var marker_eeeebbf5988aebcab9f7c305dbe8d4ba = L.marker(
+            var marker_323414035b0ed24b5be8f00719ebd607 = L.marker(
                 [43.1174087, 12.7892105],
                 {
 }
-            ).addTo(map_37e23869aec71bb3558106032a63ddd6);
+            ).addTo(map_d4bbaa1c66fc1056d0da67ce2270df0e);
         
     
-            var icon_4af757567d90695d466b520793cb43e5 = L.AwesomeMarkers.icon(
+            var icon_3ac7b8fc72c60a916a949cae5269397d = L.AwesomeMarkers.icon(
                 {
   "markerColor": "lightblue",
   "iconColor": "white",
@@ -570,34 +578,34 @@
             );
         
     
-        var popup_9d496c58795084db78faecb23c1a94a1 = L.popup({
+        var popup_ec591aaa04364e03227d0af79e293f79 = L.popup({
   "maxWidth": 300,
 });
 
         
             
-                var html_fb83d701fc1204cd319da0db84619c4a = $(`<div id="html_fb83d701fc1204cd319da0db84619c4a" style="width: 100.0%; height: 100.0%;">     <div style="font-size:14px; line-height:1.5;">         <b>📍 Nocera Umbra, Perugia, Umbria, Italia</b><br>         CAP: 06025<br>         Clienti: <b>1</b>     </div>     </div>`)[0];
-                popup_9d496c58795084db78faecb23c1a94a1.setContent(html_fb83d701fc1204cd319da0db84619c4a);
+                var html_2ac6788bac52cfda8486c20870717fe6 = $(`<div id="html_2ac6788bac52cfda8486c20870717fe6" style="width: 100.0%; height: 100.0%;">     <div style="font-size:14px; line-height:1.5;">          <b>📍 Nocera Umbra, Perugia, Umbria, Italia</b><br>          <b>CAP:</b> 06025<br>          <b>Clienti:</b> 1<br>          <b>Percentuale:</b> 0.02%      </div>     </div>`)[0];
+                popup_ec591aaa04364e03227d0af79e293f79.setContent(html_2ac6788bac52cfda8486c20870717fe6);
             
         
 
-        marker_eeeebbf5988aebcab9f7c305dbe8d4ba.bindPopup(popup_9d496c58795084db78faecb23c1a94a1)
+        marker_323414035b0ed24b5be8f00719ebd607.bindPopup(popup_ec591aaa04364e03227d0af79e293f79)
         ;
 
         
     
     
-                marker_eeeebbf5988aebcab9f7c305dbe8d4ba.setIcon(icon_4af757567d90695d466b520793cb43e5);
+                marker_323414035b0ed24b5be8f00719ebd607.setIcon(icon_3ac7b8fc72c60a916a949cae5269397d);
             
     
-            var marker_035c6b44453fc9d62e0d52442520a824 = L.marker(
+            var marker_5cbdfb738e2e5b64b3b08352f5d0c696 = L.marker(
                 [41.9268001, 12.5137703],
                 {
 }
-            ).addTo(map_37e23869aec71bb3558106032a63ddd6);
+            ).addTo(map_d4bbaa1c66fc1056d0da67ce2270df0e);
         
     
-            var icon_108ef5f5bba54b22da655b0a079cb8ec = L.AwesomeMarkers.icon(
+            var icon_b5a269ee73d556c252d6cafbfa68ecfd = L.AwesomeMarkers.icon(
                 {
   "markerColor": "lightblue",
   "iconColor": "white",
@@ -608,34 +616,34 @@
             );
         
     
-        var popup_219d9c8f0cdae426ec4ae93c94c57ca0 = L.popup({
+        var popup_53e79f8a83744771823a0ad34161ec5d = L.popup({
   "maxWidth": 300,
 });
 
         
             
-                var html_8b11c5b634928babc39bb155ef7e24c6 = $(`<div id="html_8b11c5b634928babc39bb155ef7e24c6" style="width: 100.0%; height: 100.0%;">     <div style="font-size:14px; line-height:1.5;">         <b>📍 Municipio Roma II, Roma, Roma Capitale, Lazio, Italia</b><br>         CAP: 00199<br>         Clienti: <b>1</b>     </div>     </div>`)[0];
-                popup_219d9c8f0cdae426ec4ae93c94c57ca0.setContent(html_8b11c5b634928babc39bb155ef7e24c6);
+                var html_2c737924efc2b28ebb92cf208fa856f0 = $(`<div id="html_2c737924efc2b28ebb92cf208fa856f0" style="width: 100.0%; height: 100.0%;">     <div style="font-size:14px; line-height:1.5;">          <b>📍 Municipio Roma II, Roma, Roma Capitale, Lazio, Italia</b><br>          <b>CAP:</b> 00199<br>          <b>Clienti:</b> 1<br>          <b>Percentuale:</b> 0.02%      </div>     </div>`)[0];
+                popup_53e79f8a83744771823a0ad34161ec5d.setContent(html_2c737924efc2b28ebb92cf208fa856f0);
             
         
 
-        marker_035c6b44453fc9d62e0d52442520a824.bindPopup(popup_219d9c8f0cdae426ec4ae93c94c57ca0)
+        marker_5cbdfb738e2e5b64b3b08352f5d0c696.bindPopup(popup_53e79f8a83744771823a0ad34161ec5d)
         ;
 
         
     
     
-                marker_035c6b44453fc9d62e0d52442520a824.setIcon(icon_108ef5f5bba54b22da655b0a079cb8ec);
+                marker_5cbdfb738e2e5b64b3b08352f5d0c696.setIcon(icon_b5a269ee73d556c252d6cafbfa68ecfd);
             
     
-            var marker_cc3906d29cf70b813ee270855d07c51f = L.marker(
+            var marker_b5eb61fb1a954c0bb43a75a0b94e0b77 = L.marker(
                 [43.8414017, 13.0177707],
                 {
 }
-            ).addTo(map_37e23869aec71bb3558106032a63ddd6);
+            ).addTo(map_d4bbaa1c66fc1056d0da67ce2270df0e);
         
     
-            var icon_f86c9e24502cddf0a58b6b115169c24d = L.AwesomeMarkers.icon(
+            var icon_713957c2a2c61848fb634df995e0daa0 = L.AwesomeMarkers.icon(
                 {
   "markerColor": "lightblue",
   "iconColor": "white",
@@ -646,24 +654,24 @@
             );
         
     
-        var popup_8c0adbe2bbe9f92d6e725f07a8aa7bfb = L.popup({
+        var popup_37594b5b9cbce96f94f972b48ee6dd88 = L.popup({
   "maxWidth": 300,
 });
 
         
             
-                var html_9414e1374d30ee8570281fc3ca0b44ef = $(`<div id="html_9414e1374d30ee8570281fc3ca0b44ef" style="width: 100.0%; height: 100.0%;">     <div style="font-size:14px; line-height:1.5;">         <b>📍 Fano, Pesaro e Urbino, Marche, Italia</b><br>         CAP: 61032<br>         Clienti: <b>1</b>     </div>     </div>`)[0];
-                popup_8c0adbe2bbe9f92d6e725f07a8aa7bfb.setContent(html_9414e1374d30ee8570281fc3ca0b44ef);
+                var html_2f159f7f2f8677af81c7233542ee1c91 = $(`<div id="html_2f159f7f2f8677af81c7233542ee1c91" style="width: 100.0%; height: 100.0%;">     <div style="font-size:14px; line-height:1.5;">          <b>📍 Fano, Pesaro e Urbino, Marche, Italia</b><br>          <b>CAP:</b> 61032<br>          <b>Clienti:</b> 1<br>          <b>Percentuale:</b> 0.02%      </div>     </div>`)[0];
+                popup_37594b5b9cbce96f94f972b48ee6dd88.setContent(html_2f159f7f2f8677af81c7233542ee1c91);
             
         
 
-        marker_cc3906d29cf70b813ee270855d07c51f.bindPopup(popup_8c0adbe2bbe9f92d6e725f07a8aa7bfb)
+        marker_b5eb61fb1a954c0bb43a75a0b94e0b77.bindPopup(popup_37594b5b9cbce96f94f972b48ee6dd88)
         ;
 
         
     
     
-                marker_cc3906d29cf70b813ee270855d07c51f.setIcon(icon_f86c9e24502cddf0a58b6b115169c24d);
+                marker_b5eb61fb1a954c0bb43a75a0b94e0b77.setIcon(icon_713957c2a2c61848fb634df995e0daa0);
             
 </script>
 </html>
